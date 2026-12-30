@@ -1,0 +1,81 @@
+﻿Page,Visual number on page,Visual type (Power BI internal),Visual title (if explicitly configured),Field role,Field or measure reference
+Overview,1,lineChart,Monthly Admissions by Arrival Date,Category,CalendarTable.Year-Month
+Overview,1,lineChart,Monthly Admissions by Arrival Date,Y,_Monthly Measures.Monthly Admissions
+Overview,2,card,,Values,_Measures.Total Admissions
+Overview,3,card,,Values,_Measures.Total Eligible Admissions
+Overview,4,card,,Values,_Measures.30-Day Readmission Rate
+Overview,5,card,,Values,_Measures.Unplanned Readmission Rate
+Overview,6,card,,Values,_Time Measures.Average Length of Stay
+Overview,7,card,,Values,_Time Measures.Median Days to Readmission
+Overview,8,lineChart,30-Day Readmission Rate by Discharge Date,Y,_Measures.30-Day Readmission Rate
+Overview,8,lineChart,30-Day Readmission Rate by Discharge Date,Category,CalendarTable.Year-Month
+Overview,8,lineChart,30-Day Readmission Rate by Discharge Date,Tooltips,_Monthly Measures.Monthly Readmissions
+Overview,8,lineChart,30-Day Readmission Rate by Discharge Date,Tooltips,_Measures.Total Eligible Admissions
+Overview,9,slicer,,Values,CalendarTable.Year
+Overview,10,slicer,,Values,Dim Department.DepartmentName
+Overview,11,slicer,,Values,Dim Admission Type.AdmissionType
+Overview,12,slicer,,Values,Fact Admissions.AgeGroup
+Overview,13,slicer,,Values,Fact Admissions.HospitalName
+Overview,14,clusteredColumnChart,,Y,_Timing Group and Share Measures.Readmission Timing Group Percentage
+Overview,14,clusteredColumnChart,,Category,Fact Admissions.ReadmissionTimingGroup
+Overview,15,clusteredBarChart,,Y,_Measures.Total 30-Day Readmissions
+Overview,15,clusteredBarChart,,Category,Dim Admission Type.AdmissionCategory
+Overview,16,clusteredBarChart,30-Day Readmission Rate by Department,Category,Dim Department.DepartmentName
+Overview,16,clusteredBarChart,30-Day Readmission Rate by Department,Y,_Measures.30-Day Readmission Rate
+Overview,17,shape,,,
+Overview,18,textbox,,,
+Overview,19,pageNavigator,,,
+Drivers,1,slicer,,Values,CalendarTable.Year
+Drivers,2,slicer,,Values,Dim Department.DepartmentName
+Drivers,3,slicer,,Values,Dim Admission Type.AdmissionType
+Drivers,4,slicer,,Values,Fact Admissions.AgeGroup
+Drivers,5,slicer,,Values,Fact Admissions.HospitalName
+Drivers,6,clusteredBarChart,30-Day Readmission Rate by Department,Category,Dim Department.DepartmentName
+Drivers,6,clusteredBarChart,30-Day Readmission Rate by Department,Y,_Measures.30-Day Readmission Rate
+Drivers,7,shape,,,
+Drivers,8,textbox,,,
+Drivers,9,pageNavigator,,,
+Drivers,10,clusteredBarChart,,Y,_Measures.30-Day Readmission Rate
+Drivers,10,clusteredBarChart,,Category,Dim Admission Type.AdmissionType
+Drivers,11,clusteredBarChart,,Y,_Measures.30-Day Readmission Rate
+Drivers,11,clusteredBarChart,,Category,Dim Primary Diagnosis.PrimaryDiagnosis
+Drivers,12,clusteredBarChart,,Category,Dim Patient.RecordedSex
+Drivers,12,clusteredBarChart,,Y,_Measures.30-Day Readmission Rate
+Drivers,13,clusteredBarChart,,Y,_Measures.30-Day Readmission Rate
+Drivers,13,clusteredBarChart,,Category,Dim Discharge Destination.DischargeDestination
+Drivers,14,clusteredBarChart,,Y,_Measures.30-Day Readmission Rate
+Drivers,14,clusteredBarChart,,Category,Fact Admissions.LengthOfStayGroup
+Drivers,15,barChart,"Planned, Unplanned & Unclassified Readmissions by Department",Category,Dim Department.DepartmentName
+Drivers,15,barChart,"Planned, Unplanned & Unclassified Readmissions by Department",Y,_Measures.Total Planned Readmissions
+Drivers,15,barChart,"Planned, Unplanned & Unclassified Readmissions by Department",Y,_Measures.Total Unplanned Readmissions
+Drivers,15,barChart,"Planned, Unplanned & Unclassified Readmissions by Department",Y,_Measures.Total Unclassified Readmissions
+Drivers,16,tableEx,,Values,Dim Department.DepartmentName
+Drivers,16,tableEx,,Values,_Measures.Total Eligible Admissions
+Drivers,16,tableEx,,Values,_Measures.Total 30-Day Readmissions
+Drivers,16,tableEx,,Values,_Measures.30-Day Readmission Rate
+Drivers,16,tableEx,,Values,_Timing Group and Share Measures.Share of Readmissions
+Patient Details,1,slicer,,Values,CalendarTable.Year-Month
+Patient Details,2,slicer,,Values,Dim Department.DepartmentName
+Patient Details,3,slicer,,Values,Fact Admissions.EligibilityStatus
+Patient Details,4,slicer,,Values,Fact Admissions.ReadmissionStatus
+Patient Details,5,slicer,,Values,Fact Admissions.ReadmissionTimingGroup
+Patient Details,6,shape,,,
+Patient Details,7,textbox,,,
+Patient Details,8,pageNavigator,,,
+Patient Details,9,card,,Values,_Measures.Total Admissions
+Patient Details,10,card,,Values,_Measures.Total Eligible Admissions
+Patient Details,11,card,,Values,_Measures.Total 30-Day Readmissions
+Patient Details,12,card,,Values,_Measures.30-Day Readmission Rate
+Patient Details,13,tableEx,,Values,Fact Admissions.PatientID
+Patient Details,13,tableEx,,Values,Fact Admissions.AdmissionID
+Patient Details,13,tableEx,,Values,Dim Department.DepartmentName
+Patient Details,13,tableEx,,Values,Dim Primary Diagnosis.DiagnosisShortName
+Patient Details,13,tableEx,,Values,Fact Admissions.AdmissionDate
+Patient Details,13,tableEx,,Values,Fact Admissions.DischargeDate
+Patient Details,13,tableEx,,Values,Fact Admissions.NextAdmissionDate
+Patient Details,13,tableEx,,Values,Sum(Fact Admissions.LengthOfStay)
+Patient Details,13,tableEx,,Values,Sum(Fact Admissions.DaysToReadmission)
+Patient Details,13,tableEx,,Values,Fact Admissions.EligibilityStatus
+Patient Details,13,tableEx,,Values,Fact Admissions.ReadmissionStatus
+Patient Details,13,tableEx,,Values,Fact Admissions.ReadmissionTimingGroup
+Patient Details,13,tableEx,,Values,Dim Discharge Destination.DischargeDestination

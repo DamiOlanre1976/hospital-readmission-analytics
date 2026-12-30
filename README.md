@@ -15,7 +15,7 @@ This report addresses four questions:
 - Which departments and patient/admission categories have comparatively high observed rates or volumes?
 - Which admission records contribute to the reported metrics, and what eligibility or follow-up status do they have?
 
-## Dashboard 1 — Overview
+## Dashboard 1 - Overview
 
 ![Hospital readmission overview dashboard, filtered to 2025](screenshots/overview.webp)
 
@@ -35,7 +35,7 @@ The overview combines interactive slicers, KPI cards, monthly trend lines, a rea
 
 The 1,351 readmissions come from the total row on the Drivers dashboard. Dividing 1,351 by 4,960 gives 27.24%, consistent with the displayed 27.2%. Admissions are events, not necessarily unique people. The unplanned rate is a displayed value subject to the reconciliation check in the validation notes.
 
-## Dashboard 2 — Drivers
+## Dashboard 2 - Drivers
 
 ![Hospital readmission drivers dashboard, filtered to 2025](screenshots/drivers.webp)
 
@@ -53,7 +53,7 @@ The Drivers page compares readmission rates across department, admission type, p
 
 These are descriptive patterns from the report. They do not establish causes, avoidability, or clinical performance. Differences may reflect case mix and other factors not controlled for in this dashboard.
 
-## Dashboard 3 — Patient Details
+## Dashboard 3 - Patient Details
 
 The third report page supports case-level review through year-month, department, eligibility status, readmission status and readmission timing slicers. It includes four KPI cards and a detailed table with admission identifiers, diagnosis, admission/discharge dates, next admission date and timing/status fields.
 
